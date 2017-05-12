@@ -1,3 +1,9 @@
+Hey Guys, here's the space for us to all work on the actual report, Please sign major changes you've all made =)
+
+https://github.com/kaiwhata/ENGR101-2017/blob/master/ENGR101_2016_AVCReportTemplate.docx
+
+^ I took the headings straight from this template. If you feel it's easier to edit it on googledocs then let me know and we can transfer everything there -GP
+
 **AVC Report**
 
 ENGR 101, 2016 T1
