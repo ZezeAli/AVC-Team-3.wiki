@@ -1,5 +1,12 @@
 Hey guys I thought we could use this wiki space to draft up out progress report together - GP
 
+Here is the template:
+
+https://github.com/kaiwhata/ENGR101-2017/blob/master/ENGR101_2016_AVCReportTemplate.docx
+
+
+
+
 
 ***
 
