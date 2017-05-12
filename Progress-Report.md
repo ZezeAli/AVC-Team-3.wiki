@@ -4,7 +4,8 @@ Hey guys I thought we could use this wiki space to draft up out progress report 
 ***
 
 Bot Week 2 (Hardware)
-![](https://raw.githubusercontent.com/ZezeAli/AVC-Team-3/Photos-and-Progress/IMG_1788.JPG) 
+
+https://github.com/ZezeAli/AVC-Team-3/blob/d2c5ff7a39764e2cbd4510fb2569519b08da7df4/IMG_1792.JPG
 
 - 2x Motors (Left and Right Back Wheel)
 - Needs sturdy camera mount and battery mount (3D printed). Currently has temp mock ups
