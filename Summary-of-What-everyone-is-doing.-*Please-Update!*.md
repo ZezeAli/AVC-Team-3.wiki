@@ -17,6 +17,8 @@ This will be a valuable source for our progress report and so we all can have an
 
 **Week 2 **
 
+Mon 8th May - Sun 15th May
+
 very abridged version 
 
 Hardware:- GP
@@ -27,3 +29,8 @@ Hardware:- GP
 - Needs sturdy camera mount and battery mount (3D printed). Currently has temp mock ups. (We should include CAD files)
 - Will need a second IR sensor for Quad 4 - one in the front and one on the right as specified by Jacob (who has written similar code in the past)
 - Might be too wide, considering turning pi+ADC vertical
+- Jacob added the red layer on top temporarily with the rubber bands to hold on to the battery while doing initial tests.
+
+Software:
+- An understanding of how the line following program was going to work was agreed upon between Armaan and Jacob during the meeting on Monday. We decided to use the technique talked about in lectures, and improve this technique later in the project if time permitted. 
+- The line following code was written up Monday night and bug fixed and tested on Tuesday evening. It almost works but requires a bit more hands on testing and tweaking to get through the entire quadrant.
