@@ -1,8 +1,11 @@
-Hey guys I thought we could use this wiki space to draft up out progress report together - GP
+Hey I thought we could use this space to each post what we've been up to each week or every time we go in the lab or do any work on the AVC.
 
-Here is the template:
+Please write what you've done, any problems and how you've solved it, anything you need from the other members etc.
+Also include any photos, CAD and links to any code you are referencing.  Also any references from outside sources as well!
 
-https://github.com/kaiwhata/ENGR101-2017/blob/master/ENGR101_2016_AVCReportTemplate.docx
+This will be a valuable source for our progress report and so we all can have an idea of what everyone is doing - GP
+
+
 
 
 
