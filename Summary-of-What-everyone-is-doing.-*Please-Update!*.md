@@ -15,7 +15,9 @@ This will be a valuable source for our progress report and so we all can have an
 
 
 
-**Bot Week 2 ** very abridged version 
+**Week 2 **
+
+very abridged version 
 
 Hardware:- GP
 ![](https://github.com/ZezeAli/AVC-Team-3/blob/d2c5ff7a39764e2cbd4510fb2569519b08da7df4/IMG_1792.JPG)
