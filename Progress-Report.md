@@ -12,7 +12,7 @@ Name: [your name here]
 
 Student Number: [your student ID no here]
 
-Lab day & time: [e.g. Tuesdays at 2:00pm – 4:00pm]
+Lab day & time: Tuesdays at 2:00pm – 4:00pm
 
 Throughout this lab report are task-numbered section headings for you to fill in. Make sure you read all the way to the end. Your final report must not be more than 15 pages (excluding appendices and references) 
 YOU MUST SUBMIT THIS REPORT AS A PDF FILE.
