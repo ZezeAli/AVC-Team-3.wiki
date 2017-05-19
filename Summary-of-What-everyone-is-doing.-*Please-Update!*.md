@@ -46,4 +46,24 @@ Big changes were made to the bot this week
 - a small lean due to the way the boards were stacked has been fixed (the problem was largely due to the ribbon cable between the pi and rabosheild)
 - the bot now allows for the battery to be strapped to the bottom and not to the top. As the battery is heavy and fragile, it is much safer for it to be on the bottom and can be fastened and secured so it will not slide around and/or fall off and damage itself or the bot 
 
+Software- Armaan
+16/5/2017
+The current version on the code means that is runs through very fast as we are only taking 64 pixels from the cross section , in order to slow the rate at which it runs we have decided to gather all 320 pixels from the cross section. In doing this we hope that it will increases the accuracy of the program reading from the white lines.  
+
+Issues that we are finding;
+Error Fixing:
+
+//explain how we used the getpixel method before and after the error
+
+
+We have found after running the program that pi does not recognise white pixels. After a very long time and running a few tests we found that the the camera was gaining white pixel readings that were less than 128 which meant that it read white but the pixel value was too low in order for the loop to run and the white counter to increment. In order to fix this rather than the pixel being > 128 reading white we changed it to be > 60. After testing we found that this still works efficiently reading white surfaces above this value and anything else below.
+We also had the columns and rows the wrong was around in the getpixel method, the way we had it meant that we were reading from a vertical line rather than a horizontal line. 
+
+
+
+18/05/17
+Today we went through the code and worked on debugging the code that we have to make it actually follow the line of the maze. We encountered a few problems from the write up of out initial code. We found that the pi was not getting very off readings from what we expect causing the pi to not detect the while line. The error margin was very off always getting negative readings. 
+
+We found that the problem was in our getPixel method call statement in which we were incrementing columns rather than rows causing us to get pixel readings from a vertical cross section rather the a horizontal one. Also our range was off, as we had forgotten to change it back from a testing value to take a scope of the full camera image. Tomorrow we will further debug the code hopefully making it follow the line.
+
 
