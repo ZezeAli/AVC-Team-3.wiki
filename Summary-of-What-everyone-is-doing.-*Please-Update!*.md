@@ -41,7 +41,8 @@ Hardware -GP
 ![](https://github.com/ZezeAli/AVC-Team-3/blob/Photos-and-Progress/IMG_1812.JPG)
 
 Big changes were made to the bot this week
-- The camera mount was replaced by a sturdier printed version. The camera itself is now angled more appropiately to look at the 'road' ahead. Mounts were also printed and installed for three IR sensors. (One in the from and two at the back)
+- The camera mount was replaced by a sturdier printed version. The camera itself is now angled more appropriately to look at the 'road' ahead. Mounts were also printed and installed for three IR sensors. (One in the from and two at the back)
+- The camera mount is adjustable. It can move from left to right and the angle of the camera can be changed 
 - The wheels were switched so that the two wheels powered by motors are now in the front and the third at the back. This will help communication between results received from images taken by the camera and the motorised wheels. Causing less room for error on the maze. The motors can now respond to what is directly above them
 - a small lean due to the way the boards were stacked has been fixed (the problem was largely due to the ribbon cable between the pi and rabosheild)
 - the bot now allows for the battery to be strapped to the bottom and not to the top. As the battery is heavy and fragile, it is much safer for it to be on the bottom and can be fastened and secured so it will not slide around and/or fall off and damage itself or the bot 
