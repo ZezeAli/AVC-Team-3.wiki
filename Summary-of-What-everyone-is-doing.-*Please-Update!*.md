@@ -47,10 +47,13 @@ Big changes were made to the bot this week
 - the bot now allows for the battery to be strapped to the bottom and not to the top. As the battery is heavy and fragile, it is much safer for it to be on the bottom and can be fastened and secured so it will not slide around and/or fall off and damage itself or the bot 
 
 Software- Armaan
+
 16/5/2017
+
 The current version on the code means that is runs through very fast as we are only taking 64 pixels from the cross section , in order to slow the rate at which it runs we have decided to gather all 320 pixels from the cross section. In doing this we hope that it will increases the accuracy of the program reading from the white lines.  
 
 Issues that we are finding;
+
 Error Fixing:
 
 //explain how we used the getpixel method before and after the error
